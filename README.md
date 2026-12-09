@@ -102,13 +102,13 @@ Giờ tính từ lúc bắt đầu thực hành; trên lịch của slide (trang
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Nhóm: <!-- Điền: tên hoặc số nhóm -->
-- Thành viên nhóm: <!-- Điền: chỉ họ tên, cách nhau bằng dấu ;. Làm một mình thì ghi tên mình -->
-- Repo làm chung của nhóm: <!-- Điền: link repo nhóm commit cuối buổi, hoặc ghi "làm một mình" -->
-- Sản phẩm AI của nhóm: <!-- Điền: một câu, sản phẩm làm gì, cho ai -->
+- Họ và tên: Bùi Phước Anh
+- Mã học viên: 2A202604102
+- Lớp: L3B
+- Nhóm: DAA
+- Thành viên nhóm: Bùi Phước Anh; Phan Bá An; Bùi Anh Dũng
+- Repo làm chung của nhóm: https://github.com/Cuubeo/K5-Track1-Day23-2A202604102-BuiPhuocAnh-AI-Product-Roadmap
+- Sản phẩm AI của nhóm: Meeting notes, trợ lý AI đọc bản chép lời cuộc họp nhóm dự án rồi soạn danh sách việc ai làm gì, hạn khi nào (kèm câu gốc) để team leader duyệt và gửi vào nhóm chat, thay cho việc leader tự tổng hợp và nhắc từng người sau họp.
 
 | Nhiệm vụ | File |
 |---|---|
